@@ -1,4 +1,4 @@
-<!-- Hero Banner -->
+<!-- Header Banner -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:162447,100:1F6FEB&height=200&section=header&text=Mehedi%20Mostazir&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Competitive%20Programmer%20%E2%80%A2%20Problem%20Solver%20%E2%80%A2%20Web%20Developer&descAlignY=58&descSize=16&animation=fadeIn" alt="Header Banner" />
 </p>
@@ -21,7 +21,7 @@
 
 <br />
 
-<!-- Eye-Catching Bento Tech Stack -->
+<!-- Tech Stack -->
 <h3 align="center">⚡ Tech Stack</h3>
 
 <div align="center">
@@ -51,20 +51,15 @@
 
 <br />
 
-<!-- Activity & Current Streak -->
-<h3 align="center">📈 Activity & Consistency</h3>
+<!-- Activity & Contributions -->
+<h3 align="center">📈 Activity & Contributions</h3>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=mehedi-mostazir&theme=dark&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&hide_total_contributions=true&hide_longest_streak=true&card_width=230" alt="Current Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mehedi-mostazir&theme=github-compact&hide_border=true&area=true" alt="Activity Graph" />
-</p>
-
-<!-- Subtle Footer Wave -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,50:162447,100:0D1117&height=90&section=footer" alt="Footer Banner" />
+  <img src="./assets/contrib-2m.svg" alt="Last 2 Months Contributions" />
 </p>
 
 <br />
@@ -74,7 +69,7 @@
   <i>"Backend at heart — I prefer working quietly behind the scenes, building the engine that keeps everything running."</i>
 </p>
 
-<!-- Subtle Footer Wave -->
+<!-- Footer Wave -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,50:162447,100:0D1117&height=90&section=footer" alt="Footer Banner" />
 </p>
