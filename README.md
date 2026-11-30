@@ -14,7 +14,7 @@
 <h3 align="center">👨‍💻 About Me</h3>
 
 <p align="center">
-  Practicing <b>Data Structures & Algorithms</b> daily • Skilled in <b>C++, Python & C</b><br />
+  Practicing <b>Data Structures & Algorithms</b> daily • Skilled in <b>python,cpp,java,c</b><br />
   Exploring <b>OOP, STL, Data Analysis (Pandas & NumPy)</b> & <b>Web Development</b><br />
   🚀 Goal: Becoming a <b>Software Engineer</b> with strong problem-solving fundamentals
 </p>
@@ -28,7 +28,7 @@
 
 | 💻 Languages | 📊 Data & Web | 🛠️ Database & Tools |
 | :---: | :---: | :---: |
-| <img src="https://go-skill-icons.vercel.app/api/icons?i=cpp,python,c&theme=dark" alt="Languages" /> | <img src="https://go-skill-icons.vercel.app/api/icons?i=pandas,numpy,django,tailwind&theme=dark" alt="Data & Web" /> | <img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,git,github,vscode&theme=dark" alt="Database & Tools" /> |
+| <img src="https://go-skill-icons.vercel.app/api/icons?i=python,cpp,java,c&theme=dark" alt="Languages" /> | <img src="https://go-skill-icons.vercel.app/api/icons?i=pandas,numpy,django,tailwind,fastapi&theme=dark" alt="Data & Web" /> | <img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,git,github,vscode,anaconda&theme=dark" alt="Database & Tools" /> |
 
 </div>
 
