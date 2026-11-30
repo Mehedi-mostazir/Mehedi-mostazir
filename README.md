@@ -66,7 +66,7 @@
 
 <!-- Personal Note -->
 <p align="center">
-  <i>"Backend at heart — I prefer working quietly behind the scenes, building the engine that keeps everything running."</i>
+  <img src="./personal-note.svg" width="100%" alt="Personal Note">
 </p>
 
 <!-- Footer Wave -->
